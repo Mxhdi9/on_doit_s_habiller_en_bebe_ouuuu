@@ -1,0 +1,67 @@
+/* Medical reports retain a quiet, continuous reading surface. */
+#nodalOs .nodal-window.medical-report-window { width: min(920px, calc(100vw - 144px)); height: min(810px, calc(100dvh - var(--nodal-taskbar-height) - 48px)); background: #091a2d; }
+#nodalOs .medical-report-window .nodal-window-body { display: flex; min-height: 0; padding: 0; overflow: hidden; background: #091a2d; }
+#nodalOs .nodal-medical-viewer { display: flex; flex: 1 1 auto; flex-direction: column; min-width: 0; min-height: 0; height: 100%; color: #e4edf7; background: #091a2d; }
+#nodalOs .nodal-medical-toolbar { display: flex; flex: 0 0 auto; align-items: center; gap: 12px; min-height: 49px; padding: 9px 17px; border-bottom: 1px solid #29445b; color: #b9cbdc; background: #101f30; font-size: 12px; line-height: 1.4; }
+#nodalOs .nodal-medical-toolbar > :first-child { margin-right: auto; }
+#nodalOs .nodal-medical-file { display: grid; gap: 2px; min-width: 0; }
+#nodalOs .nodal-medical-file strong { color: #d8e7f3; font-size: 13px; font-weight: 600; }
+#nodalOs .nodal-medical-file span { color: #92adc3; font-size: 10px; }
+#nodalOs .nodal-medical-tools { display: flex; align-items: center; flex-wrap: wrap; justify-content: flex-end; gap: 6px; }
+#nodalOs .nodal-medical-tools button { min-height: 31px; padding: 5px 10px; border: 1px solid #365770; border-radius: 4px; color: #c0dced; background: #172d40; font-size: 12px; line-height: 1.4; white-space: nowrap; }
+#nodalOs .nodal-medical-tools button:hover { border-color: #6393af; background: #23465e; }
+#nodalOs .nodal-medical-toolbar :is(strong, span) { color: #c3d5e6; font-weight: 400; }
+#nodalOs .medical-report-window [data-nodal-medical-progress] { color: #9db9ce; font-variant-numeric: tabular-nums; white-space: nowrap; }
+#nodalOs .medical-report-window [data-nodal-medical-autoscroll] { min-height: 31px; padding: 5px 10px; border: 1px solid #365770; border-radius: 4px; color: #c0dced; background: #172d40; font-size: 12px; line-height: 1.4; white-space: nowrap; }
+#nodalOs .medical-report-window [data-nodal-medical-autoscroll]:hover { border-color: #6393af; background: #23465e; }
+#nodalOs .medical-report-window [data-nodal-medical-autoscroll][aria-pressed="true"] { border-color: #78bbd4; color: #e0f5ff; background: #27556c; }
+#nodalOs .nodal-medical-scroll { flex: 1 1 0; min-width: 0; min-height: 0; overflow: auto; overscroll-behavior: contain; scrollbar-gutter: stable; scrollbar-color: #7ab4cf #0d2033; background: #091a2d; }
+#nodalOs .nodal-medical-scroll::-webkit-scrollbar { width: 8px; }
+#nodalOs .nodal-medical-scroll::-webkit-scrollbar-track { background: #0d2033; }
+#nodalOs .nodal-medical-scroll::-webkit-scrollbar-thumb { border-color: #0d2033; background: #7ab4cf; }
+#nodalOs .nodal-medical-scroll:focus-visible { outline: 1px solid #6ac5e96b; outline-offset: -1px; }
+#nodalOs .nodal-medical-document { width: 100%; max-width: 800px; margin: 0 auto; padding: 28px 48px 48px; color: #e0e9f3; font-family: "Segoe UI", Arial, sans-serif; font-size: 16px; line-height: 1.85; overflow-wrap: anywhere; }
+#nodalOs .nodal-medical-seal { display: block; width: 110px; height: 110px; margin: 0 auto 18px; color: #d9e9f8; }
+#nodalOs .nodal-medical-seal svg { display: block; width: 100%; height: 100%; }
+#nodalOs .nodal-medical-heading { margin-bottom: 26px; text-align: center; }
+#nodalOs .nodal-medical-document .nodal-medical-heading > p { margin: 7px 0; color: #b6c9dc; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; }
+#nodalOs .nodal-medical-heading h1 { margin: 18px 0 15px; color: #f4f8fe; font-size: clamp(25px, 3vw, 33px); font-weight: 600; letter-spacing: .025em; line-height: 1.35; text-decoration: underline; text-decoration-color: #a3bed2; text-decoration-thickness: 1px; text-underline-offset: 8px; }
+#nodalOs .nodal-medical-meta { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px 24px; margin: 0 0 28px; padding: 15px 0; border-top: 1px solid #345069; border-bottom: 1px solid #345069; font-size: 13px; line-height: 1.7; }
+#nodalOs .nodal-medical-meta > div { min-width: 0; }
+#nodalOs .nodal-medical-document .nodal-medical-meta > p { margin: 0; color: #c8d9e8; font-size: 13px; line-height: 1.7; }
+#nodalOs .nodal-medical-meta dt { margin-bottom: 3px; color: #92afc5; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; }
+#nodalOs .nodal-medical-meta dd { margin: 0; color: #d4e3ef; }
+#nodalOs .nodal-medical-section { margin: 38px 0 0; }
+#nodalOs .nodal-medical-section h2 { margin: 0 0 24px; color: #f1f6fd; font-size: 18px; font-weight: 600; line-height: 1.55; text-align: center; text-decoration: underline; text-decoration-color: #aac5da; text-decoration-thickness: 1px; text-underline-offset: 6px; }
+#nodalOs .nodal-medical-document :is(p, li) { margin: 0 0 19px; color: #dce7f2; font-size: inherit; line-height: inherit; }
+#nodalOs .nodal-medical-document strong { color: #f0f5fc; font-weight: 600; }
+#nodalOs .nodal-medical-transcript { margin: 25px 0; padding: 16px 21px; border: 0; border-left: 2px solid #6cabc7; color: #d3e3ef; background: #10263b; font-style: normal; }
+#nodalOs .nodal-medical-transcript p:last-child { margin-bottom: 0; }
+#nodalOs .nodal-medical-redaction { padding: 1px 5px; border-radius: 2px; color: #9fb5ca; background: #020a13; font-size: .9em; }
+#nodalOs .nodal-medical-status { flex: 0 0 auto; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 4px 14px; min-height: 29px; padding: 7px 17px; border-top: 1px solid #29445b; color: #90abc0; background: #101f30; font-size: 11px; line-height: 1.45; }
+
+@media (max-width: 960px) {
+  #nodalOs .nodal-window.medical-report-window { width: calc(100vw - 124px); }
+  #nodalOs .nodal-medical-document { padding-right: 34px; padding-left: 34px; }
+}
+@media (max-width: 640px) {
+  #nodalOs .nodal-window.medical-report-window,
+  #nodalOs .nodal-window.medical-report-window.is-maximized { top: 8px !important; left: 8px !important; width: calc(100% - 16px) !important; height: calc(100% - 16px) !important; max-height: none; }
+  #nodalOs .nodal-medical-toolbar { flex-wrap: wrap; gap: 7px 12px; padding: 9px 12px; }
+  #nodalOs .nodal-medical-toolbar > :first-child { flex-basis: 100%; }
+  #nodalOs .nodal-medical-tools { justify-content: flex-start; gap: 4px; }
+  #nodalOs .nodal-medical-tools button { padding-inline: 6px; font-size: 11px; }
+  #nodalOs .nodal-medical-document { padding: 24px 21px 36px; font-size: 15px; line-height: 1.8; }
+  #nodalOs .nodal-medical-seal { width: 88px; height: 88px; margin-bottom: 17px; }
+  #nodalOs .nodal-medical-heading h1 { font-size: 25px; }
+  #nodalOs .nodal-medical-meta { grid-template-columns: 1fr; gap: 12px; margin-bottom: 30px; padding-block: 16px; }
+  #nodalOs .nodal-medical-section { margin-top: 30px; }
+  #nodalOs .nodal-medical-section h2 { margin-bottom: 20px; font-size: 17px; }
+  #nodalOs .nodal-medical-transcript { padding: 13px 15px; }
+  #nodalOs .nodal-medical-status { padding: 6px 12px; font-size: 10px; }
+}
+@media (max-height: 440px) {
+  #nodalOs .nodal-medical-toolbar { min-height: 39px; padding-block: 5px; }
+  #nodalOs .nodal-medical-status { min-height: 24px; padding-block: 4px; }
+  #nodalOs .nodal-medical-document { padding-top: 25px; }
+}
