@@ -389,3 +389,20 @@
   #nodalOs .nodal-tree-children { flex: 1 1 auto; min-height: 0; overflow-x: hidden; overflow-y: auto; }
   #nodalOs .nodal-sidebar-network { flex: 0 0 auto; }
 }
+
+/* Soon displays the supplied portrait unchanged inside a native NODAL window. */
+#nodalOs .nodal-soon-symbol { display: grid; place-items: center; width: 36px; height: 42px; padding: 0; border: 0; border-radius: 0; background: transparent; }
+#nodalOs .nodal-soon-symbol > img { display: block; width: 100%; height: 100%; border: 0; border-radius: 0; object-fit: contain; }
+#nodalOs .nodal-window.soon-image-window { width: min(680px, calc(100vw - 144px)); height: min(880px, calc(100dvh - var(--nodal-taskbar-height) - 48px)); min-width: 0; min-height: 0; background: #030608; }
+#nodalOs .soon-image-window .nodal-window-body { display: grid; flex: 1 1 0; place-items: center; min-width: 0; min-height: 0; padding: 12px; overflow: hidden; background: #030608; }
+#nodalOs .soon-image-window .nodal-soon-image { display: block; width: 100%; height: 100%; min-width: 0; min-height: 0; max-width: 100%; max-height: 100%; margin: 0; border: 0; border-radius: 0; object-fit: contain; object-position: center; }
+@media (max-width: 640px) {
+  #nodalOs .nodal-window.soon-image-window { top: 8px !important; left: 8px !important; width: calc(100% - 16px); height: calc(100% - 16px); max-height: none; }
+  #nodalOs .soon-image-window .nodal-window-body { padding: 8px; }
+}
+@media (max-height: 440px) {
+  #nodalOs .nodal-window.soon-image-window { top: 8px !important; height: calc(100% - 16px); max-height: none; }
+  #nodalOs .soon-image-window .nodal-window-body { padding: 6px; }
+}
+
+#nodalOs .nodal-window.soon-image-window.is-maximized { top: 8px !important; left: 8px !important; width: calc(100% - 16px); height: calc(100% - 16px); max-width: none; max-height: none; }
