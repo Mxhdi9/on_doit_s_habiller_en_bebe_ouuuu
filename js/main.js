@@ -2940,16 +2940,14 @@ document.getElementById("downloadReport")?.addEventListener("click", () => {
 });
 
 
-/* Archives chiffrées NODAL OS : données incluses. */
-/* Archives NODAL : enveloppes AES-256-GCM, contenu authentifié. */
+/* Archives narratives NODAL regroupées dans Réseau, en consultation libre. */
 window.NODAL_VAULT_DATA = {
-  "version": 1,
-  "iterations": 210000,
+  "version": 2,
   "folders": [
     {
       "id": "medical",
       "title": "DOSSIERS MÉDICAUX",
-      "description": "2 dossiers cliniques · fichiers protégés par mot de passe",
+      "description": "2 dossiers cliniques · consultation libre",
       "classification": "SECRET MÉDICAL / N-17",
       "documents": [
         {
@@ -2958,10 +2956,16 @@ window.NODAL_VAULT_DATA = {
           "reference": "ASC / MED / N17-IC-01",
           "date": "Révision 2042 · pièces sources de datation incomplète",
           "kind": "Rapport médical militaire · TXT",
-          "sealed": {
-            "salt": "hTkV3SSwlRS4qpOrpSvmnQ==",
-            "iv": "zEeEGxCCK0ohOELL",
-            "ciphertext": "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"
+          "data": {
+            "format": "medical-report",
+            "title": "N17_IC_01.txt",
+            "reference": "ASC / MED / N17-IC-01",
+            "kind": "Rapport médical militaire · TXT",
+            "classification": "SECRET MÉDICAL / ASCALON",
+            "subject": "NADIR DELGADO — N-17",
+            "date": "Révision 2042 · pièces sources de datation incomplète",
+            "text": "# DIVISION MÉDICALE — PROGRAMME ASCALON\n## REGISTRE CLINIQUE CONSOLIDÉ\n\n**DOSSIER :** ASC / MED / N17-IC-01\n**SUJET :** NADIR DELGADO — N-17\n**CLASSIFICATION :** SECRET MÉDICAL / ASCALON\n**RÉVISION :** 2042 — jour et mois caviardés\n**PIÈCES SOURCES :** années 2020 ; annexes ultérieures de datation incomplète\n**MÉDECIN RÉFÉRENT :** Dr ███████ — signature conservée sous scellés\n\n---\n\n# 1. ANTÉCÉDENTS MÉDICAUX ET OPÉRATOIRES\n\nLes archives décrivent une formation militaire sous contrainte, des traumatismes répétés et plusieurs interventions dont les comptes rendus sont incomplets. Le consentement éclairé aux procédures cognitives n'est pas établi. M. DUVAL apparaît comme responsable référent du programme, sans que cette fonction établisse sa participation à chaque acte médical.\n\nLes copies des années 2020 attestent une interface neuronale et un Speedware militaire. Les optiques, la prothèse gauche, le Biomonitor et l'assistance SH-02 figurent dans des annexes ultérieures. Cette distinction porte sur les pièces disponibles, pas sur une chronologie opératoire certaine. Leur configuration actuelle ne doit pas être projetée sur l'incident d'Orange, daté 202█.\n\nLes dates exactes de pose ne sont pas récupérées. Aucune nouvelle intervention n'est déduite d'une simple mise à jour d'inventaire.\n\n# 2. INVENTAIRE DES DISPOSITIFS IMPLANTÉS\n\n**A. Interface neuronale expérimentale ASCALON.** Présence attestée dans les pièces des années 2020 ; date non documentée. Assure la communication entre système nerveux et dispositifs cybernétiques. A servi de support d'acquisition lors de procédures cognitives externes. Ne confère aucune aptitude naturelle de netrunning. Des anomalies mnésiques et des perturbations neurologiques sont signalées après certaines séances, sans causalité démontrée.\n\n**B. Sandevistan militaire, ancienne génération.** Présence attestée dans les pièces des années 2020 ; date non documentée. Speedware améliorant temporairement les réflexes et le traitement sensorimoteur. Les comptes rendus associent les sollicitations prolongées à une fatigue importante, des tremblements, une perte de précision et une désorientation. Il ne modifie pas l'écoulement du temps et n'assure aucune invulnérabilité. Disponibilité actuelle non certifiée ; aucune désignation commerciale tardive retenue.\n\n**C. Optiques Kiroshi.** Première mention dans une annexe ultérieure ; date non documentée. Correction visuelle, grossissement limité et adaptation lumineuse destinés à l'observation de précision. Aucun franchissement optique des parois, aucune identification infaillible ni acquisition automatique d'une cible n'est documenté. Étalonnage récent absent.\n\n**D. Bras cybernétique gauche.** Première mention dans une annexe ultérieure ; date non documentée. Prothèse compensant une atteinte antérieure dont les circonstances restent couvertes par le secret médical. Le bras droit demeure biologique. Fonctionnalité mécanique supérieure à une prothèse conventionnelle, sous réserve d'entretien. Douleurs résiduelles, sensations fantômes et difficultés de coordination peuvent subsister ; maintenance récente non attestée.\n\n**E. Biomonitor.** Première mention dans une annexe ultérieure ; date non documentée. Mesure et mémorise certaines constantes physiologiques. Ne traite pas les blessures et ne bloque pas les commandes externes. Une copie locale associée à l'incident Mia présente des relevés résiduels ou ultérieurs incompatibles avec le seul statut distant. Son horodatage et sa chaîne de conservation demeurent incomplets.\n\n**F. Assistance cardiaque expérimentale SH-02.** Première mention dans une annexe ultérieure ; date non documentée. Soutien temporaire d'une fonction circulatoire compromise, dépendant de structures biologiques encore viables. Ne constitue pas un second cœur de résurrection. État après le dernier incident : indéterminé, possiblement dégradé. Aucune nouvelle récupération ne peut être garantie.\n\n# 3. ÉTAT NEUROLOGIQUE ET SÉQUELLES\n\nLes observations disponibles rapportent un sommeil perturbé, des souvenirs fragmentaires, des épisodes de dépersonnalisation et de dissociation, une difficulté à attribuer certains souvenirs et des réactions émotionnelles inhabituelles. Leur fréquence actuelle n'est pas établie.\n\nCes symptômes ne démontrent ni dangerosité ni cyberpsychose. Le traumatisme, le conditionnement imposé, la surcharge neuronale, une défaillance matérielle et les procédures cognitives restent des hypothèses distinctes ou associées. Aucun mécanisme unique n'est confirmé. Voir N17_EVALUATION_NEUROLOGIQUE.txt.\n\n# 4. HISTORIQUE DES EXPÉRIMENTATIONS COGNITIVES\n\nDes fragments des années 2020 indiquent l'enregistrement partiel de données cognitives lors d'une procédure expérimentale issue de recherches récupérées sur Soulkiller. L'information donnée au sujet, l'étendue de l'acquisition et la destination des copies ne sont pas établies. Aucun engramme complet, stable ou exploitable n'est authentifié.\n\nIl s'agit d'une expérimentation externe utilisant l'interface, pas d'un implant supplémentaire. Les anciens registres dépourvus d'entrée « engramme » sont incomplets ; cette absence n'établit ni l'absence d'enregistrement ni la continuité d'une conscience. Le rapprochement avec les cinquante décès d'Orange demeure une hypothèse d'enquête, sans conclusion causale.\n\n# 5. OBSERVATIONS RELATIVES À L'INTERRUPTION DES SYSTÈMES\n\nLa transmission par Mia Dale d'une commande d'autodestruction, son acquittement et l'affichage distant du décès constituent les éléments conservés de l'événement. Sa date n'est pas documentée ici. Cet incident est distinct de l'alerte de compte « décédé » relevée à Orange en 202█.\n\nQuatre états doivent être séparés : arrêt des systèmes cybernétiques ; interruption des constantes mesurées ; perte des fonctions neurologiques ; décès biologique irréversible. Un acquittement informatique ne documente pas à lui seul ces quatre états.\n\nLa copie locale du Biomonitor contient une activité résiduelle ou ultérieure, sans synchronisation suffisamment fiable pour conclure à une récupération. L'ancienne annotation « reprise locale autonome » et l'hypothèse d'un SH-02 isolé de l'ordre sont reclassées comme interprétations non validées. La révision ne modifie pas le message réellement affiché à distance.\n\n# 6. ÉTAT MÉDICAL ACTUEL\n\nAu terme de la consolidation de 2042, les données restent insuffisantes pour certifier l'état biologique et cognitif actuel du sujet. L'intégrité des dispositifs n'est pas démontrée par leur seule présence au registre. Une éventuelle survie resterait exceptionnelle, avec séquelles possibles ; elle ne constituerait pas une protection reproductible contre une nouvelle interruption.\n\nUne sauvegarde partielle ne restaure pas un cerveau irréversiblement détruit. L'existence d'une copie numérique ne prouverait pas la survie de la personne originale. Aucune intervention attribuée à AC-001 n'est cliniquement authentifiée.\n\n# 7. AVIS ET RÉSERVES DU MÉDECIN RÉFÉRENT\n\nLe présent document remplace l'ancien inventaire sans effacer les divergences des pièces sources. Il ne vaut ni aptitude opérationnelle ni certificat de décès. Les archives de recherche décrivent des hypothèses, pas une thérapeutique maîtrisée.\n\n**L'intégrité fonctionnelle des implants ne permet pas de conclure à l'intégrité cognitive du sujet. Les données disponibles demeurent insuffisantes pour établir les conséquences à long terme des expérimentations subies.**\n\nDr ███████ — Division médicale\nRévision 2042 / original et annotations antérieures conservés sous scellés.\n",
+            "heading": "N-17 — DOSSIER MÉDICAL"
           }
         }
       ]
@@ -2969,7 +2973,7 @@ window.NODAL_VAULT_DATA = {
   ]
 };
 
-/* NODAL OS: local explorer, window manager and encrypted archives. */
+/* NODAL OS: local explorer, window manager and narrative archives. */
 const nodalWindowDefinitions = {
   explorer: {
     title: "Ce PC",
@@ -3039,7 +3043,8 @@ const nodalVaultFolders = [
     : folder),
   ...(nodalSoulkillerData?.folders || []),
 ];
-const nodalFolderCache = new Map();
+const nodalNetworkFolders = [...nodalPublicFolders, ...nodalVaultFolders];
+const nodalNetworkImages = [{id:'soon', title:'Soon', description:'Avis de recherche — Mia Dale', kind:'Image · PNG'}];
 const nodalDocumentCache = new Map();
 const nodalSystemFolders = [
   {id:'library-desktop',title:'Bureau',icon:'desktop'},
@@ -3051,27 +3056,9 @@ const nodalSystemFolders = [
   {id:'library-videos',title:'Vidéos',icon:'videos'},
 ];
 const nodalExplorerState = {folder:'quick-access',query:'',history:['quick-access'],index:0,quickExpanded:true,computerExpanded:true};
-let nodalSession = 0, nodalUnlockRequest = 0, nodalUnlockTarget = null;
-let nodalNotificationTimer = 0, nodalSearchTimer = 0, nodalClockTimer = 0, nodalIdleTimer = 0;
-let nodalLoginPending = false, nodalReturnFocus = null, nodalDialogReturnFocus = null;
+let nodalNotificationTimer = 0, nodalSearchTimer = 0, nodalClockTimer = 0;
+let nodalLoginPending = false, nodalReturnFocus = null;
 const nodalRunningApps = document.getElementById('nodalRunningApps');
-const nodalVaultDialog = document.createElement('dialog');
-nodalVaultDialog.className = 'nodal-vault-dialog';
-nodalVaultDialog.setAttribute('aria-labelledby','nodalVaultTitle');
-nodalVaultDialog.setAttribute('aria-describedby','nodalVaultDescription');
-nodalVaultDialog.innerHTML = `<form class="nodal-vault-form">
-  <span class="nodal-vault-mark" aria-hidden="true">◈</span>
-  <p class="nodal-document-classification">ASCALON / ACCÈS RESTREINT</p>
-  <h2 id="nodalVaultTitle">Archive verrouillée</h2><p id="nodalVaultDescription"></p>
-  <label class="nodal-vault-label" for="nodalVaultPassword">Mot de passe de l’archive</label>
-  <input id="nodalVaultPassword" type="password" autocomplete="off" required maxlength="256" aria-describedby="nodalVaultFeedback" />
-  <p class="nodal-vault-feedback" id="nodalVaultFeedback" role="status"></p>
-  <div class="nodal-vault-actions"><button type="button" data-nodal-cancel>Annuler</button><button type="submit">Déverrouiller</button></div></form>`;
-nodalOs?.appendChild(nodalVaultDialog);
-const nodalVaultForm = nodalVaultDialog.querySelector('form');
-const nodalVaultPassword = document.getElementById('nodalVaultPassword');
-const nodalVaultFeedback = document.getElementById('nodalVaultFeedback');
-
 function nodalEscape(value) {
   return String(value ?? '').replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 }
@@ -3086,7 +3073,7 @@ function nodalFolder(id) {
   return [...nodalSystemFolders,...nodalPublicFolders,...nodalVaultFolders].find(folder => folder.id === id);
 }
 function nodalFolderFiles(id) {
-  return nodalFolderCache.get(id)?.documents || nodalVaultFolders.find(folder => folder.id === id && !folder.sealed)?.documents || [];
+  return nodalVaultFolders.find(folder => folder.id === id)?.documents || [];
 }
 function nodalDocument(id) {
   for (const folder of nodalVaultFolders) {
@@ -3096,11 +3083,13 @@ function nodalDocument(id) {
   return null;
 }
 function nodalFolderTile(folder) {
-  const locked = folder.sealed && !nodalFolderCache.has(folder.id);
-  return `<button class="nodal-folder-tile" type="button" data-nodal-folder="${nodalEscape(folder.id)}"><span class="nodal-folder-icon" aria-hidden="true"></span><span><strong>${nodalEscape(folder.title)}</strong><small>${nodalEscape(folder.description)}</small>${folder.sealed ? `<span class="nodal-lock-badge">${locked ? '◈ Verrouillé' : '◇ Dossier ouvert'}</span>` : ''}</span></button>`;
+  return `<button class="nodal-folder-tile" type="button" data-nodal-folder="${nodalEscape(folder.id)}"><span class="nodal-folder-icon" aria-hidden="true"></span><span><strong>${nodalEscape(folder.title)}</strong><small>${nodalEscape(folder.description)}</small></span></button>`;
 }
 function nodalFileRow(file) {
-  return `<button class="nodal-file-row" type="button" data-nodal-document="${nodalEscape(file.id)}"><span aria-hidden="true">▤</span><span><strong>${nodalEscape(file.title)}</strong><small>${nodalEscape(file.reference)} · ${nodalEscape(file.kind)}</small></span><span class="nodal-file-meta">${nodalDocumentCache.has(file.id) ? '◇ Ouvert' : '◈ Mot de passe requis'}</span></button>`;
+  return `<button class="nodal-file-row" type="button" data-nodal-document="${nodalEscape(file.id)}"><span aria-hidden="true">▤</span><span><strong>${nodalEscape(file.title)}</strong><small>${nodalEscape(file.reference)} · ${nodalEscape(file.kind)}</small></span><span class="nodal-file-meta">Lecture libre</span></button>`;
+}
+function nodalImageRow(file) {
+  return `<button class="nodal-file-row" type="button" data-nodal-window="${nodalEscape(file.id)}"><span aria-hidden="true">▧</span><span><strong>${nodalEscape(file.title)}</strong><small>${nodalEscape(file.description)} · ${nodalEscape(file.kind)}</small></span><span class="nodal-file-meta">Lecture libre</span></button>`;
 }
 function nodalDriveTile() {
   return `<button class="nodal-drive-tile" type="button" data-nodal-folder="drive-c" aria-label="Ouvrir Disque local C, 128 Go libres sur 256 Go"><span class="nodal-drive-icon" aria-hidden="true"></span><strong>Disque local (C:)</strong><i aria-hidden="true"><b style="width:50%"></b></i><small>128 Go libres sur 256 Go</small></button>`;
@@ -3109,7 +3098,7 @@ function nodalExplorerIcon(name) {
   return window.NodalExplorerIcons.render(name);
 }
 function nodalLibraryTile(folder, frequent = false) {
-  const path = folder.id.startsWith('library-') ? 'Ce PC' : 'Disque local (C:)';
+  const path = folder.id === 'network' ? 'Réseau' : folder.id.startsWith('library-') ? 'Ce PC' : 'Réseau';
   return `<button class="${frequent ? 'nodal-frequent-tile' : 'nodal-system-tile'}" type="button" data-nodal-folder="${nodalEscape(folder.id)}"><span class="nodal-library-symbol" aria-hidden="true">${nodalExplorerIcon(folder.icon || 'folder')}</span><span><strong>${nodalEscape(folder.title)}</strong><small>${path}</small></span></button>`;
 }
 function renderNodalSidebar(active = nodalExplorerState.folder) {
@@ -3121,40 +3110,32 @@ function renderNodalSidebar(active = nodalExplorerState.folder) {
 
 function nodalExplorerResults() {
   const {folder,query} = nodalExplorerState;
-  const scope = ['root','drive-c','quick-access'].includes(folder) || nodalSystemFolders.some(item => item.id === folder);
+  const networkScope = ['network','quick-access'].includes(folder);
   const matches = item => nodalSearchText(`${item.title} ${item.description || ''} ${item.reference || ''} ${item.kind || ''}`).includes(nodalSearchText(query));
-  const allFolders = [...nodalPublicFolders,...nodalVaultFolders];
   let count = 0, html = '';
   if (query) {
-    const folders = [...nodalSystemFolders,...allFolders].filter(matches);
-    const files = (scope ? nodalVaultFolders.flatMap(item => nodalFolderFiles(item.id)) : nodalFolderFiles(folder)).filter(matches);
-    count = folders.length + files.length;
-    html = `<h3 class="nodal-section-heading">Résultats pour « ${nodalEscape(query)} »</h3><div class="nodal-folder-grid">${folders.map(nodalFolderTile).join('')}</div><div class="nodal-file-list">${files.map(nodalFileRow).join('')}</div>`;
+    const searchableFolders = networkScope ? [...(folder === 'quick-access' ? nodalSystemFolders : []), ...nodalNetworkFolders] : folder === 'root' ? nodalSystemFolders : [];
+    const folders = searchableFolders.filter(matches);
+    const files = (networkScope ? nodalVaultFolders.flatMap(item => nodalFolderFiles(item.id)) : nodalFolderFiles(folder)).filter(matches);
+    const images = networkScope ? nodalNetworkImages.filter(matches) : [];
+    count = folders.length + files.length + images.length;
+    html = `<h3 class="nodal-section-heading">Résultats pour « ${nodalEscape(query)} »</h3><div class="nodal-folder-grid">${folders.map(nodalFolderTile).join('')}</div><div class="nodal-file-list">${files.map(nodalFileRow).join('')}${images.map(nodalImageRow).join('')}</div>`;
   } else if (folder === 'quick-access') {
-    const frequent = ['library-desktop','library-downloads','library-documents','library-pictures','neural-research','medical','restricted-archives'].map(nodalFolder).filter(Boolean);
+    const frequent = ['library-desktop','library-downloads','library-documents','library-pictures','network'].map(nodalFolder).filter(Boolean);
     count = frequent.length;
     html = `<h3 class="nodal-section-heading">Dossiers fréquents (${count})</h3><div class="nodal-frequent-grid">${frequent.map(item => nodalLibraryTile(item,true)).join('')}</div>`;
+  } else if (folder === 'network') {
+    count = nodalNetworkFolders.length + nodalNetworkImages.length;
+    html = `<h3 class="nodal-section-heading">Dossiers (${nodalNetworkFolders.length})</h3><div class="nodal-folder-grid">${nodalNetworkFolders.map(nodalFolderTile).join('')}</div><h3 class="nodal-section-heading">Images (${nodalNetworkImages.length})</h3><div class="nodal-file-list">${nodalNetworkImages.map(nodalImageRow).join('')}</div>`;
   } else if (folder === 'root') {
     count = nodalSystemFolders.length + 1;
     html = `<h3 class="nodal-section-heading">Dossiers (${nodalSystemFolders.length})</h3><div class="nodal-system-grid">${nodalSystemFolders.map(item => nodalLibraryTile(item)).join('')}</div><h3 class="nodal-section-heading">Périphériques et lecteurs (1)</h3><div class="nodal-drive-grid">${nodalDriveTile()}</div>`;
-  } else if (folder === 'drive-c') {
-    count = allFolders.length;
-    html = `<h3 class="nodal-section-heading">Dossiers (${allFolders.length})</h3><div class="nodal-folder-grid">${allFolders.map(nodalFolderTile).join('')}</div>`;
   } else if (nodalVaultFolders.some(item => item.id === folder)) {
     const files = nodalFolderFiles(folder); count = files.length;
     html = `<h3 class="nodal-section-heading">${nodalEscape(nodalFolder(folder)?.title)}</h3><div class="nodal-file-list">${files.map(nodalFileRow).join('')}</div>`;
   } else if (folder === 'library-desktop') {
-    count = 3;
-    html = `<h3 class="nodal-section-heading">Bureau</h3><div class="nodal-system-grid"><button class="nodal-system-tile" type="button" data-nodal-window="trash"><span class="nodal-library-symbol" aria-hidden="true">${nodalExplorerIcon('folder')}</span><span><strong>Corbeille</strong><small>Raccourci</small></span></button>${nodalLibraryTile({...nodalFolder('quick-access'),title:'Explorateur de fichiers'})}<button class="nodal-system-tile" type="button" data-nodal-window="soon"><span class="nodal-library-symbol nodal-soon-symbol" aria-hidden="true"><img src="./assets/images/nodal-soon.png" alt="" /></span><span><strong>Soon</strong><small>Image</small></span></button></div>`;
-  } else {
-    const contents = {
-      'library-documents': allFolders.filter(item => ['dossier','neural-research','medical','restricted-archives'].includes(item.id)),
-      'library-pictures': allFolders.filter(item => item.id === 'photos'),
-      'library-music': allFolders.filter(item => item.id === 'audio'),
-      'library-downloads': allFolders.filter(item => item.id === 'transmissions'),
-    }[folder] || [];
-    count = contents.length;
-    html = `<div class="nodal-folder-grid">${contents.map(nodalFolderTile).join('')}</div>`;
+    count = 2;
+    html = `<h3 class="nodal-section-heading">Bureau</h3><div class="nodal-system-grid"><button class="nodal-system-tile" type="button" data-nodal-window="trash"><span class="nodal-library-symbol" aria-hidden="true">${nodalExplorerIcon('folder')}</span><span><strong>Corbeille</strong><small>Raccourci</small></span></button>${nodalLibraryTile({...nodalFolder('quick-access'),title:'Explorateur de fichiers'})}</div>`;
   }
   if (!count) html += `<div class="nodal-empty-state"><strong>${query ? 'Aucun élément trouvé' : 'Ce dossier est vide.'}</strong>${query ? '<p>Essayez un autre nom.</p>' : ''}</div>`;
   return {html,status:`${count} élément${count > 1 ? 's' : ''}`};
@@ -3163,9 +3144,11 @@ function renderNodalExplorer() {
   const {folder,index,history} = nodalExplorerState, result = nodalExplorerResults();
   const location = nodalFolder(folder);
   const system = nodalSystemFolders.some(item => item.id === folder);
-  const parent = folder === 'root' || folder === 'quick-access' || folder === 'drive-c' || folder === 'network' || system ? 'root' : 'drive-c';
+  const parent = folder === 'root' || folder === 'quick-access' || folder === 'drive-c' || folder === 'network' || system ? 'root' : 'network';
   const topLevel = ['root','quick-access','network'].includes(folder);
-  const breadcrumbs = topLevel ? `<span aria-current="page">${nodalEscape(location?.title)}</span>` : `<button type="button" data-nodal-folder="root">Ce PC</button><span>›</span>${folder === 'drive-c' || system ? `<span aria-current="page">${nodalEscape(location?.title)}</span>` : `<button type="button" data-nodal-folder="drive-c">Disque local (C:)</button><span>›</span><span aria-current="page">${nodalEscape(location?.title)}</span>`}`;
+  const breadcrumbs = topLevel ? `<span aria-current="page">${nodalEscape(location?.title)}</span>` : folder === 'drive-c' || system
+    ? `<button type="button" data-nodal-folder="root">Ce PC</button><span>›</span><span aria-current="page">${nodalEscape(location?.title)}</span>`
+    : `<button type="button" data-nodal-folder="network">Réseau</button><span>›</span><span aria-current="page">${nodalEscape(location?.title)}</span>`;
   return `<div class="nodal-explorer-ui"><div class="nodal-explorer-tabs"><span>Fichier</span><span class="is-current">${folder === 'quick-access' ? 'Accueil' : 'Ordinateur'}</span><span>Affichage</span></div><div class="nodal-explorer-ribbon"><button type="button" data-nodal-folder="quick-access">★ Accès rapide</button><button type="button" data-nodal-folder="root">▣ Ce PC</button><button type="button" data-nodal-action="refresh">↻ Actualiser</button></div>
     <div class="nodal-explorer-address"><button type="button" data-nodal-history="-1" aria-label="Précédent" ${index === 0 ? 'disabled' : ''}>←</button><button type="button" data-nodal-history="1" aria-label="Suivant" ${index === history.length - 1 ? 'disabled' : ''}>→</button><button type="button" data-nodal-folder="${parent}" aria-label="Dossier parent" ${topLevel ? 'disabled' : ''}>↑</button><nav class="nodal-breadcrumbs" aria-label="Chemin du dossier">${breadcrumbs}</nav><input type="search" data-nodal-search aria-label="Rechercher dans ${nodalEscape(location?.title)}" placeholder="Rechercher dans ${nodalEscape(location?.title)}" value="${nodalEscape(nodalExplorerState.query)}" autocomplete="off" /></div>
     <div class="nodal-explorer-main">${renderNodalSidebar()}<div class="nodal-explorer-content" tabindex="-1">${result.html}</div></div><footer class="nodal-explorer-status" role="status">${result.status}</footer></div>`;
@@ -3189,97 +3172,38 @@ function refreshNodalExplorer(resultsOnly = false) {
 }
 function navigateNodalFolder(id,historyIndex = null) {
   if (['root','quick-access','drive-c','network'].includes(id) || nodalSystemFolders.some(folder => folder.id === id) || nodalVaultFolders.some(folder => folder.id === id)) {
-    const folder = nodalFolder(id);
-    if (folder?.sealed && !nodalFolderCache.has(id)) {
-      requestNodalUnlock({title:folder.title,sealed:folder.sealed,onUnlock:data => {nodalFolderCache.set(id,data); navigateNodalFolder(id,historyIndex);}}); return;
-    }
     window.clearTimeout(nodalSearchTimer);
     if (historyIndex !== null) nodalExplorerState.index = historyIndex;
     else if (id !== nodalExplorerState.folder) {nodalExplorerState.history.splice(nodalExplorerState.index + 1); nodalExplorerState.history.push(id); nodalExplorerState.index = nodalExplorerState.history.length - 1;}
     nodalExplorerState.folder = id; nodalExplorerState.query = ''; openNodalWindow('explorer'); refreshNodalExplorer();
-    nodalWindows.querySelector('[data-nodal-open="explorer"] .nodal-explorer-content')?.focus({preventScroll:true}); updateNodalDesktopLocks();
+    nodalWindows.querySelector('[data-nodal-open="explorer"] .nodal-explorer-content')?.focus({preventScroll:true});
   } else if (nodalPublicFolders.some(folder => folder.id === id)) openNodalWindow(id);
 }
 function renderNodalPhotos() {
   const photos = [['./assets/images/subjects/nadir.png','N-17 / Portrait du sujet'],['./assets/images/subjects/panam.png','Panam / Contact identifié'],['./assets/images/subjects/cain-voss.png','Caïn Voss / Archive de surveillance']];
   return `<div class="nodal-photo-grid">${photos.map(([src,caption]) => `<figure class="nodal-photo-card"><img src="${src}" alt="${caption}" loading="lazy" decoding="async" data-nodal-photo /><div class="nodal-photo-fallback">FRAGMENT INDISPONIBLE</div><figcaption>${caption}</figcaption></figure>`).join('')}</div>`;
 }
-function updateNodalDesktopLocks() {
-  nodalDesktop?.querySelectorAll('.nodal-icon[data-nodal-folder]').forEach(button => {const folder = nodalFolder(button.dataset.nodalFolder); button.lastElementChild.textContent = `${folder?.title || 'Archive'} · ${nodalFolderCache.has(folder?.id) ? 'ouvert' : 'verrouillé'}`;});
-}
-async function decryptNodalArchive(sealed,password) {
-  const bytes = base64 => Uint8Array.from(atob(base64),char => char.charCodeAt(0));
-  const material = await crypto.subtle.importKey('raw',new TextEncoder().encode(password),'PBKDF2',false,['deriveKey']);
-  const key = await crypto.subtle.deriveKey({name:'PBKDF2',salt:bytes(sealed.salt),iterations:window.NODAL_VAULT_DATA.iterations,hash:'SHA-256'},material,{name:'AES-GCM',length:256},false,['decrypt']);
-  const plaintext = await crypto.subtle.decrypt({name:'AES-GCM',iv:bytes(sealed.iv)},key,bytes(sealed.ciphertext));
-  return JSON.parse(new TextDecoder().decode(plaintext));
-}
-function requestNodalUnlock(target) {
-  if (!window.isSecureContext || !window.crypto?.subtle) {showNodalNotification('Archive chiffrée : ouvrez NODAL via HTTPS ou localhost.'); return;}
-  cancelNodalUnlock(); nodalUnlockTarget = target; nodalDialogReturnFocus = document.activeElement;
-  document.getElementById('nodalVaultTitle').textContent = target.title;
-  document.getElementById('nodalVaultDescription').textContent = target.documentId ? 'Document classifié. Une autorisation individuelle est requise.' : 'Dossier classifié. Saisissez son mot de passe pour afficher les fichiers.';
-  nodalVaultDialog.showModal(); nodalVaultPassword.focus();
-}
-function cancelNodalUnlock() {
-  nodalUnlockRequest++; nodalUnlockTarget = null; nodalVaultPassword.value = ''; nodalVaultPassword.removeAttribute('aria-invalid'); nodalVaultFeedback.textContent = '';
-  nodalVaultForm.setAttribute('aria-busy','false'); nodalVaultForm.querySelector('[type="submit"]').disabled = false; nodalVaultPassword.disabled = false;
-  if (nodalVaultDialog.open) nodalVaultDialog.close();
-  if (nodalDialogReturnFocus?.isConnected) nodalDialogReturnFocus.focus({preventScroll:true}); nodalDialogReturnFocus = null;
-}
-nodalVaultForm.addEventListener('submit',async event => {
-  event.preventDefault(); const target = nodalUnlockTarget;
-  if (!target || nodalVaultForm.getAttribute('aria-busy') === 'true') return;
-  const request = ++nodalUnlockRequest, session = nodalSession;
-  nodalVaultForm.setAttribute('aria-busy','true'); nodalVaultForm.querySelector('[type="submit"]').disabled = true;
-  nodalVaultFeedback.textContent = 'Vérification de l’autorisation…'; nodalVaultPassword.removeAttribute('aria-invalid');
-  const password = nodalVaultPassword.value; nodalVaultPassword.value = ''; nodalVaultPassword.disabled = true;
-  try {
-    const data = await decryptNodalArchive(target.sealed,password);
-    if (request !== nodalUnlockRequest || session !== nodalSession) return;
-    cancelNodalUnlock(); target.onUnlock(data); scheduleNodalArchiveLock();
-  } catch {
-    if (request !== nodalUnlockRequest || session !== nodalSession) return;
-    nodalVaultFeedback.textContent = 'Accès refusé. Mot de passe incorrect ou archive endommagée.'; nodalVaultPassword.setAttribute('aria-invalid','true'); nodalVaultPassword.disabled = false; nodalVaultPassword.focus();
-  } finally {
-    if (request === nodalUnlockRequest) {nodalVaultForm.setAttribute('aria-busy','false'); nodalVaultForm.querySelector('[type="submit"]').disabled = false; nodalVaultPassword.disabled = false;}
-  }
-});
-nodalVaultDialog.querySelector('[data-nodal-cancel]').addEventListener('click',cancelNodalUnlock);
-nodalVaultDialog.addEventListener('cancel',event => {event.preventDefault(); cancelNodalUnlock();});
 function renderNodalDocument(data) {
   if (data.format === 'medical-report') return window.NodalMedicalReportViewer.render(data);
   return `<article class="nodal-document"><header class="nodal-document-header"><p class="nodal-document-classification">${nodalEscape(data.classification)}</p><h2>${nodalEscape(data.title)}</h2><dl class="nodal-document-meta"><div><dt>Référence</dt><dd>${nodalEscape(data.reference)}</dd></div><div><dt>Sujet</dt><dd>${nodalEscape(data.subject)}</dd></div><div><dt>Date</dt><dd>${nodalEscape(data.date)}</dd></div></dl></header>${data.sections.map(section => `<section class="nodal-document-section"><h3>${nodalEscape(section.heading)}</h3>${String(section.body).split('\n').filter(Boolean).map(paragraph => `<p>${nodalEscape(paragraph)}</p>`).join('')}</section>`).join('')}<footer class="nodal-document-footer">${nodalEscape(data.footer)}</footer></article>`;
 }
 function openNodalDocument(id) {
-  const file = nodalDocument(id); if (!file || (nodalFolder(file.folderId)?.sealed && !nodalFolderCache.has(file.folderId))) return;
-  const open = data => {
-    const report = data.format === 'medical-report';
-    const element = createNodalWindow(`document-${id}`,data.title,renderNodalDocument(data),{variant:report ? 'document-window medical-report-window' : 'document-window'});
-    if (element) {
-      element.dataset.nodalProtected = file.folderId;
-      if (report) window.NodalMedicalReportViewer.mount(element);
-    }
-    refreshNodalExplorer(true); updateNodalDesktopLocks();
-  };
-  if (nodalDocumentCache.has(id)) open(nodalDocumentCache.get(id));
-  else requestNodalUnlock({title:file.title,sealed:file.sealed,documentId:id,onUnlock:data => {nodalDocumentCache.set(id,data); open(data);}});
+  const file = nodalDocument(id); if (!file?.data) return;
+  const data = file.data, report = data.format === 'medical-report';
+  const element = createNodalWindow(`document-${id}`,data.title,renderNodalDocument(data),{variant:report ? 'document-window medical-report-window' : 'document-window'});
+  if (element) {
+    nodalDocumentCache.set(id,data);
+    element.dataset.nodalDocumentFolder = file.folderId;
+    if (report) window.NodalMedicalReportViewer.mount(element);
+  }
 }
-function lockNodalArchives(notify = true) {
-  nodalSession++; cancelNodalUnlock(); window.clearTimeout(nodalSearchTimer); window.clearTimeout(nodalIdleTimer); nodalFolderCache.clear(); nodalDocumentCache.clear();
-  nodalWindows?.querySelectorAll('[data-nodal-protected]').forEach(element => {window.NodalMedicalReportViewer?.dispose(element); element.remove();});
+function resetNodalArchives() {
+  window.clearTimeout(nodalSearchTimer); nodalDocumentCache.clear();
+  nodalWindows?.querySelectorAll('[data-nodal-document-folder]').forEach(element => {window.NodalMedicalReportViewer?.dispose(element); element.remove();});
   resetNodalTrash();
   Object.assign(nodalExplorerState,{folder:'quick-access',query:'',history:['quick-access'],index:0,quickExpanded:true,computerExpanded:true}); if (nodalTaskbarSearch) nodalTaskbarSearch.value = '';
-  refreshNodalExplorer(); updateNodalDesktopLocks(); updateNodalTaskbar();
-  if (notify) {showNodalNotification('Archives reverrouillées. Autorisations de session effacées.'); const explorer = nodalWindows.querySelector('[data-nodal-open="explorer"]:not(.hidden)'); if (explorer) focusNodalWindow(explorer,true);}
+  refreshNodalExplorer(); updateNodalTaskbar();
 }
-function scheduleNodalArchiveLock() {
-  window.clearTimeout(nodalIdleTimer);
-  if (nodalFolderCache.size || nodalDocumentCache.size) nodalIdleTimer = window.setTimeout(() => lockNodalArchives(),5 * 60 * 1000);
-}
-nodalOs?.addEventListener('pointerdown',scheduleNodalArchiveLock,{passive:true});
-nodalOs?.addEventListener('keydown',scheduleNodalArchiveLock);
-nodalOs?.addEventListener('wheel',scheduleNodalArchiveLock,{passive:true});
 function updateNodalClock() {
   const clock = nodalDesktop?.querySelector('.nodal-tray time'); if (!clock) return;
   const now = new Date(); clock.dateTime = now.toISOString();
@@ -3318,7 +3242,7 @@ function selectNodalUser(id, {focus = true, animate = true} = {}) {
 function resetNodalOs() {
   nodalBootTimers.forEach(window.clearTimeout); nodalBootTimers = [];
   window.clearTimeout(nodalNotificationTimer); window.clearTimeout(nodalSearchTimer); window.clearInterval(nodalClockTimer);
-  lockNodalArchives(false); nodalWrongAttempts = 0; nodalWindowZ = 210; nodalMemoryNoticeShown = false; nodalOpenedWindowIds.clear(); nodalLoginPending = false;
+  resetNodalArchives(); nodalWrongAttempts = 0; nodalWindowZ = 210; nodalMemoryNoticeShown = false; nodalOpenedWindowIds.clear(); nodalLoginPending = false;
   nodalActiveUser = null; delete nodalOs.dataset.nodalSessionUser;
   nodalWindows?.replaceChildren(); updateNodalTaskbar();
   nodalLogin?.classList.add('hidden'); nodalDesktop?.classList.add('hidden'); nodalBoot?.classList.remove('hidden'); nodalNotification?.classList.add('hidden');
@@ -3509,7 +3433,7 @@ nodalDesktop?.addEventListener('click',event => {
   if (target.dataset.nodalAudio) return openNodalPopup('Lecture impossible',['Fichier corrompu.','Fragment restauré : 13 %']);
   switch (target.dataset.nodalAction) {
     case 'refresh': refreshNodalExplorer(); showNodalNotification('Index local actualisé.'); break;
-    case 'help': openNodalPopup('Raccourcis NODAL',['Ctrl + K : rechercher dans les archives.','Alt + ← / → : historique de l’explorateur.','Échap : fermer le menu ou la fenêtre active.','Double-clic sur le titre : agrandir ou restaurer.','La barre des tâches permet de réduire et restaurer les fenêtres.','Les archives se reverrouillent après 5 minutes sans interaction.']); break;
+    case 'help': openNodalPopup('Raccourcis NODAL',['Ctrl + K : rechercher dans les archives.','Alt + ← / → : historique de l’explorateur.','Échap : fermer le menu ou la fenêtre active.','Double-clic sur le titre : agrandir ou restaurer.','La barre des tâches permet de réduire et restaurer les fenêtres.']); break;
   }
 });
 nodalWindows?.addEventListener('input',event => {
@@ -3520,21 +3444,21 @@ nodalWindows?.addEventListener('input',event => {
 nodalTaskbarSearchForm?.addEventListener('submit',event => {
   event.preventDefault(); const query = nodalTaskbarSearch.value.trim(); if (!query) return; closeNodalStartMenu();
   if (normalizeCode(query) === 'CATALEYA') {openNodalPopup('ANOMALIE ÉMOTIONNELLE',['ANOMALIE ÉMOTIONNELLE DÉTECTÉE','Le sujet N-17 n’est plus totalement contrôlable.']); nodalTaskbarSearch.value = ''; return;}
-  navigateNodalFolder('root'); nodalExplorerState.query = query; refreshNodalExplorer(); nodalWindows.querySelector('[data-nodal-search]')?.focus();
+  navigateNodalFolder('network'); nodalExplorerState.query = query; refreshNodalExplorer(); nodalWindows.querySelector('[data-nodal-search]')?.focus();
 });
 nodalDesktopConsoleForm?.addEventListener('submit',event => {
   event.preventDefault(); const command = nodalDesktopConsoleInput.value.trim(); nodalDesktopConsoleInput.value = '';
   appendNodalDesktopLine('sys',normalizeCode(command) === 'CATALEYA' ? 'Le sujet N-17 n’est plus totalement contrôlable.' : 'Commande locale non reconnue.');
 });
 document.addEventListener('keydown',event => {
-  if (!body.classList.contains('nodal-os-open') || event.defaultPrevented || nodalVaultDialog.open) return;
+  if (!body.classList.contains('nodal-os-open') || event.defaultPrevented) return;
   if (event.key === 'Escape') {
     event.preventDefault();
     if (!nodalStartMenu.classList.contains('hidden')) {closeNodalStartMenu(); nodalStartButton.focus();}
     else if (nodalDesktop.classList.contains('hidden')) closeNodalOs();
     else {const active = nodalWindows.querySelector('.is-active:not(.hidden)'); if (active) closeNodalWindow(active); else closeNodalOs();}
   }
-  if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'k' && !nodalDesktop.classList.contains('hidden')) {event.preventDefault(); openNodalWindow('explorer'); nodalWindows.querySelector('[data-nodal-search]')?.focus();}
+  if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'k' && !nodalDesktop.classList.contains('hidden')) {event.preventDefault(); navigateNodalFolder('network'); nodalWindows.querySelector('[data-nodal-search]')?.focus();}
   if (event.altKey && ['ArrowLeft','ArrowRight'].includes(event.key) && !nodalDesktop.classList.contains('hidden')) {event.preventDefault(); const index = nodalExplorerState.index + (event.key === 'ArrowLeft' ? -1 : 1); if (index >= 0 && index < nodalExplorerState.history.length) navigateNodalFolder(nodalExplorerState.history[index],index);}
   if (event.key === 'Tab') {
     const focusable = [...nodalOs.querySelectorAll('button,input,[tabindex="0"]')].filter(item => item.getClientRects().length && !item.disabled && window.getComputedStyle(item).visibility === 'visible'); if (!focusable.length) {event.preventDefault(); (nodalLoginPending ? nodalLoginTitle : nodalBoot).focus(); return;}
@@ -3545,4 +3469,4 @@ document.addEventListener('keydown',event => {
 });
 let nodalResizeFrame = 0;
 window.addEventListener('resize',() => {if (!body.classList.contains('nodal-os-open') || nodalResizeFrame) return; nodalResizeFrame = requestAnimationFrame(() => {nodalResizeFrame = 0; nodalWindows.querySelectorAll('.nodal-window').forEach(fitNodalWindow);});});
-window.addEventListener('pagehide',() => lockNodalArchives(false));
+window.addEventListener('pagehide',() => resetNodalArchives());
