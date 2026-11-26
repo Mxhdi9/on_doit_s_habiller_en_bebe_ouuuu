@@ -1236,6 +1236,10 @@
                 <span>Sujet C-14</span>
                 <strong>ACTIF</strong>
               </button>
+              <button class="subject-row live" type="button" data-alt-gate data-subject-title="AC-001 // Altiera Cunningham" data-subject-detail="Netrunning / recherche informatique. Décès biologique consigné en 2013 ; activité numérique suspectée dans les vestiges de l’ancien Net." data-subject-hint="Personne d’intérêt extérieure. Dernière activité non authentifiée ; collaboration volontaire avec ASCALON non établie.">
+                <span>Sujet AC-001 // ALT</span>
+                <strong>SUSPECTÉE</strong>
+              </button>
               <button class="subject-row muted" type="button" data-subject-title="Sujet L-15" data-subject-detail="Conditionnement partiel. Obéissance correcte, sang-froid insuffisant." data-subject-hint="Pas de foyer en France.">
                 <span>Sujet L-15</span>
                 <strong>PARTIEL</strong>
@@ -1648,6 +1652,91 @@
           </article>
         </section>
 
+        <section class="page" id="page-ac001" data-page="ac001">
+          <button class="subject-back" type="button" data-page="subjects">&larr; Sujets</button>
+          <div class="section-head">
+            <p class="kicker">Sujet consultable</p>
+            <h2>Sujet AC-001</h2>
+          </div>
+
+          <article class="case-file n17-case ac001-case">
+            <div class="file-stamp">ACCÈS RESTREINT // PERSONNE D’INTÉRÊT</div>
+
+            <div class="n17-hero">
+              <figure class="n17-portrait ac001-portrait">
+                <img id="altProfileImage" src="./assets/images/subjects/alt-cunningham-placeholder.svg?v=20261126-soulkiller" alt="Portrait non disponible d’Altiera Cunningham ; emplacement réservé dans le registre AC-001" />
+                <figcaption>Portrait non versé // AC-001</figcaption>
+              </figure>
+
+              <div class="n17-identity-panel ac001-identity-panel">
+                <p class="kicker">ASCALON / Personne d’intérêt extérieure</p>
+                <h3>Altiera Cunningham</h3>
+                <p>
+                  Personne d’intérêt scientifique et technologique extérieure au programme ASCALON.
+                  Ses travaux de netrunning et de recherche informatique sont associés à l’origine de Soulkiller.
+                  Aucun rattachement opérationnel à l’organisation n’est consigné.
+                </p>
+                <div class="n17-status-grid" aria-label="Résumé du dossier AC-001">
+                  <span><strong>Biologique</strong> Décédée depuis 2013</span>
+                  <span><strong>Numérique</strong> Activité suspectée</span>
+                  <span><strong>Localisation</strong> Indéterminée</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="case-grid">
+              <div>
+                <p class="field-label">Nom</p>
+                <p>Altiera Cunningham</p>
+              </div>
+              <div>
+                <p class="field-label">Identifiant</p>
+                <p>AC-001</p>
+              </div>
+              <div>
+                <p class="field-label">Alias</p>
+                <p>ALT</p>
+              </div>
+              <div>
+                <p class="field-label">Spécialité</p>
+                <p>Netrunning / recherche informatique</p>
+              </div>
+              <div>
+                <p class="field-label">Dernière activité attribuée</p>
+                <p>NON AUTHENTIFIÉE</p>
+              </div>
+              <div>
+                <p class="field-label">Projet associé</p>
+                <p>Soulkiller</p>
+              </div>
+            </div>
+
+            <div class="observation">
+              <p class="field-label">Observation</p>
+              <p>
+                Le décès du corps biologique est consigné en 2013. En 2042, les traces attribuées à ALT
+                dans les vestiges de l’ancien Net restent difficiles à distinguer de fragments conservés,
+                de relais ou d’une identité réutilisée. L’activité numérique est suspectée ; les signaux
+                récents ne permettent ni authentification de leur origine ni localisation.
+              </p>
+              <p>
+                ASCALON a récupéré des fragments de recherches issus de ses anciens travaux sur Soulkiller.
+                Des tentatives de prise de contact sont documentées depuis plusieurs années. Les pièces
+                disponibles ne prouvent pas qu’Alt collabore volontairement avec l’organisation.
+              </p>
+            </div>
+
+            <ul class="fragment-lines">
+              <li><strong>Nature du dossier :</strong> personne d’intérêt scientifique et technologique, extérieure au personnel ASCALON.</li>
+              <li><strong>Support biologique :</strong> décès consigné en 2013 ; aucun changement de ce statut n’est établi.</li>
+              <li><strong>Présence numérique :</strong> activité suspectée dans les vestiges de l’ancien Net ; localisation indéterminée.</li>
+              <li><strong>Pièces récupérées :</strong> fragments de recherches associés à Soulkiller, conservés sous accès restreint.</li>
+              <li><strong>Contact recherché :</strong> démarches poursuivies depuis plusieurs années ; dernière activité attribuée non authentifiée.</li>
+              <li><strong>Réserve d’attribution :</strong> aucune preuve formelle de collaboration volontaire. Une trace numérique ne constitue pas une confirmation de contact.</li>
+            </ul>
+          </article>
+        </section>
+
         <section class="page page-cartography" id="page-cartography" data-page="cartography">
           <div class="section-head ops-head">
             <p class="kicker">ASCALON / CARTOGRAPHIE OPÉRATIONNELLE</p>
@@ -1846,7 +1935,8 @@
     </main>
 
     <script src="./js/nodal-explorer-icons.js?v=20261112-quick-hidden"></script>
-    <script src="./js/nodal-medical-viewer.js?v=20261123-implants"></script>
-    <script src="./js/main.js?v=20261123-soon-access"></script>
+    <script src="./js/nodal-medical-viewer.js?v=20261126-soulkiller"></script>
+    <script src="./js/nodal-soulkiller-data.js?v=20261126-soulkiller"></script>
+    <script src="./js/main.js?v=20261126-soulkiller"></script>
   </body>
 </html>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1400" role="img" aria-labelledby="altPortraitTitle altPortraitDescription">
+  <title id="altPortraitTitle">AC-001 — Portrait non disponible</title>
+  <desc id="altPortraitDescription">Emplacement institutionnel sans visage pour le dossier Altiera Cunningham. Aucune ressource visuelle appropriée n’est actuellement versée au registre.</desc>
+  <rect width="900" height="1400" fill="#020303"/>
+  <rect x="58" y="70" width="784" height="1256" fill="none" stroke="#d7c58e" stroke-opacity=".18"/>
+  <path d="M58 126h784M58 1216h784" fill="none" stroke="#d7c58e" stroke-opacity=".18"/>
+  <g fill="#d7c58e" font-family="Consolas, Courier New, monospace" text-anchor="middle">
+    <text x="450" y="109" font-size="20" letter-spacing="7">ASCALON / REGISTRE</text>
+    <text x="450" y="193" font-size="16" letter-spacing="3" opacity=".65">PERSONNE D’INTÉRÊT EXTÉRIEURE</text>
+  </g>
+  <g fill="none" stroke="#d7c58e" stroke-width="2" stroke-opacity=".38">
+    <path d="M360 253h126l54 54v67H360Z"/>
+    <path d="M486 253v54h54M384 333h79M384 351h109"/>
+    <path d="M310 245h-28v150h28M590 245h28v150h-28"/>
+  </g>
+  <g fill="#e1d8c3" font-family="Consolas, Courier New, monospace" text-anchor="middle">
+    <text x="450" y="454" font-size="58" letter-spacing="9">AC-001</text>
+    <text x="450" y="508" font-size="25" letter-spacing="2">ALTIERA CUNNINGHAM</text>
+    <text x="450" y="570" font-size="21" letter-spacing="3" fill="#d7c58e">PORTRAIT NON VERSÉ</text>
+    <text x="450" y="615" font-size="16" letter-spacing="2" opacity=".65">EMPLACEMENT RÉSERVÉ</text>
+    <text x="450" y="1258" font-size="16" letter-spacing="3" fill="#d7c58e" opacity=".6">AC-001 / ACCÈS RESTREINT</text>
+  </g>
+</svg>

@@ -1,4 +1,4 @@
-/* Read-only medical report viewer. Content is supplied after archive decryption. */
+/* Read-only institutional report viewer. Content is supplied after archive decryption. */
 (() => {
   "use strict";
   const readers = new WeakMap();
@@ -42,21 +42,27 @@
     return output.join("");
   }
 
-  function seal() {
-    return `<svg class="nodal-medical-seal" viewBox="0 0 160 160" role="img" aria-label="Emblème médical ASCALON">
+  function seal(data) {
+    const medical = /^ASC\s*\/\s*MED\b/i.test(String(data.reference));
+    const label = medical ? "Emblème médical ASCALON" : "Emblème des archives ASCALON";
+    const division = medical ? "DIVISION MÉDICALE" : "ARCHIVES RESTREINTES";
+    const mark = medical
+      ? '<path d="M69 48h22v21h21v22H91v21H69V91H48V69h21Z" fill="currentColor"/>'
+      : '<path d="m80 47 34 62H96L80 79l-16 30H46Zm0 9-25 45h5l20-37 20 37h5Z" fill="currentColor"/>';
+    return `<svg class="nodal-medical-seal" viewBox="0 0 160 160" role="img" aria-label="${label}">
       <circle cx="80" cy="80" r="73" fill="none" stroke="currentColor" stroke-width="2"/>
       <circle cx="80" cy="80" r="67" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="2 3"/>
       <circle cx="80" cy="80" r="56" fill="none" stroke="currentColor" opacity=".5"/>
-      <path d="M69 48h22v21h21v22H91v21H69V91H48V69h21Z" fill="currentColor"/>
+      ${mark}
       <text x="80" y="30" fill="currentColor" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="9" letter-spacing="2.2">ASCALON</text>
-      <text x="80" y="135" fill="currentColor" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="7.5" letter-spacing="1.3">DIVISION MÉDICALE</text>
+      <text x="80" y="135" fill="currentColor" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="7.5" letter-spacing="1.3">${division}</text>
     </svg>`;
   }
 
   function render(data) {
     const title = String(data.title ?? "Inventaire des implants").trim() || "Inventaire des implants";
-    const fileTitle = /\.txt$/i.test(title) ? title : `${title}.txt`;
-    const heading = title.replace(/\.txt$/i, "");
+    const fileTitle = /\.(?:txt|log)$/i.test(title) ? title : `${title}.txt`;
+    const heading = String(data.heading || title.replace(/\.(?:txt|log)$/i, ""));
     const lines = String(data.text ?? "").replace(/\r\n/g, "\n").trimEnd().split("\n");
     const divider = lines.findIndex(line => /^---+$/.test(line.trim()));
     const intro = lines.slice(0, divider < 0 ? 0 : divider).filter(line => line.trim());
@@ -68,7 +74,7 @@
         <button type="button" data-nodal-medical-autoscroll aria-pressed="false">Lecture automatique</button>
       </div></div>
       <div class="nodal-medical-scroll" tabindex="0" role="document" aria-label="${escape(title)}">
-        <article class="nodal-medical-document"><header class="nodal-medical-heading">${seal()}
+        <article class="nodal-medical-document"><header class="nodal-medical-heading">${seal(data)}
           ${institution.map(line => `<p>${inline(line.replace(/^#{1,6}\s+/, ""))}</p>`).join("")}
           <h1>${escape(heading)}</h1><p class="nodal-medical-reference">${escape(data.reference)}</p>
         </header><div class="nodal-medical-meta">${metadata.map(line => `<p>${inline(line.trim())}</p>`).join("")}</div>
